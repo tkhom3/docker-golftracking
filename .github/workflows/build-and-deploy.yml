@@ -14,5 +14,5 @@ permissions:
 
 jobs:
   build-and-release-image:
-    uses: tkhom3/gha-workflows/.github/workflows/build-and-push-image.yml@b53f471a3ed6bb0f5be117f1c6614556e667af95 # v1.0.43
+    uses: tkhom3/gha-workflows/.github/workflows/build-and-push-image.yml@78144e2cf97484a6b49cbbf9b16604e60f238267 # v1.0.46
     secrets: inherit
